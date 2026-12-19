@@ -146,6 +146,38 @@ body {
     color: #333333;
     line-height: 1.5;
 }
+.about-glavno {
+    width: 100%;
+}
+.about-div {
+    background-color: white;
+    width: 100%;
+    padding: 64px 24px;
+}
+.about-vsebina {
+    max-width: 1200px;
+    margin: auto;
+}
+.about-vsebina h1 {
+    font-size: 64px;
+    font-weight: 400;
+    color: black;
+    margin-bottom: 32px;
+    padding-bottom: 16px;
+}
+.about-besedilo {
+    background-color: #f3ede2;
+    border: 1px solid black;
+    padding: 32px;
+    max-width: 800px;
+}
+.about-besedilo p {
+    font-size: 18px;
+    color: #3a3939;
+    
+    margin-bottom: 20px;
+}
+
 .noga {
   background-color: white;
   border-top: 1px solid black;
