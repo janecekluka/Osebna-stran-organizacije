@@ -1,12 +1,21 @@
-.header {
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Space Grotesk' Arial, Helvetica, sans-serif;
     background-color: white;
-    border-bottom: 1px solid #e5e5e5;
+    color: black;
+    line-height: 1.5;
+}
+.header {
+    background-color:white;
+    border-bottom: 1px solid black;
     width: 100%;
 }
 .header-vsebina {
     max-width: 1200px;
-    margin: 0 auto;
     padding: 20px 24px;
+    margin: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -16,6 +25,7 @@
     font-size: 22px;
     color: black;
     font-weight: 700;
+    letter-spacing: 0.5px;
 }
 .navigation {
     display: flex;
@@ -24,22 +34,125 @@
 }
 .navigation a {
     text-decoration: none;
-    color: rgb(98, 97, 97);
+    color: #616161;
     font-size: 16px;
     font-weight: 500;
     padding-bottom: 4px;
     border-bottom: 2px solid transparent;
 }
 .navigation a.trenutna {
-    color: #0057b7;
-    border-bottom: 2px solid #0057b7;
+    color: black;
+    border-bottom: 2px solid black;
+}
+#domov-glavno {
+    width: 100%;
+}
+.s1 {
+    background-color: white;
+    border-bottom: black;
+    width: 100%;
+    padding: 64px 24px;
+}
+.s1-vsebina {
+    max-width: 1200px;
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    gap: 48px;
+}
+.s1-besedilo {
+    width: 55%;
+}
+
+.s1 h1 {
+    font-size: 76px;
+    font-weight: 400;
+    color: black;
+    letter-spacing: -2px;
+    margin-bottom: 24px;
+}
+.s1 .opis {
+    font-size: 18px;
+    color: #3a3939;
+    max-width: 520px;
+    margin-bottom: 36px;
+}
+.gumb {
+    display: inline-block;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    padding: 14px 28px;
+    border: 1px solid black;
+}
+.gumb:hover {
+    background-color:white;
+    color: black;
+}
+.s1-slika-okvir {
+    width: 45%;
+    background-color: #f3ede2;
+    border: 1px solid black;
+    padding: 16px;
+}
+.s1-slika-okvir img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.pod-sliko {
+    font-size: 12px;
+    color: #444444;
+    margin-top: 10px;
+    letter-spacing: 0.5px;
+}
+.s2 {
+    width: 100%;
+    padding: 56px 24px;
+    background-color: white;
+}
+.s2-vsebina {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 24px;
+    justify-content: space-between;
+}
+.kartica {
+    width: 33%;
+    background-color: #f3ede2;
+    border: 1px solid black;
+    padding: 16px;
+}
+.st-kartice {
+    font-size: 12px;
+    color: #616161;
+    margin-bottom: 8px;
+}
+.kartica h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid black;
+}
+.kartica p {
+    font-size: 15px;
+    color: #333333;
+    line-height: 1.5;
 }
 .noga {
   background-color: white;
-  border-top: 1px solid #e5e5e5;
+  border-top: 1px solid black;
   width: 100%;
   text-align: center;
   padding: 20px 24px;
   font-size: 14px;
-  color: rgb(98,97,97);
+  color: #444444;
 }
+
